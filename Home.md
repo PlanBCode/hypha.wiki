@@ -4,3 +4,5 @@
 * minor/trivial changes can be pushed directly to master
 * master branche should always be stable
 * all commits in master branche (also: after merge) should be usable (= not break system)
+
+
